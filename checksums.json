@@ -1,0 +1,14 @@
+{
+  "arcup": {
+    "x86_64_linux": {},
+    "aarch64_linux": {},
+    "x86_64_macos": {},
+    "aarch64_macos": {}
+  },
+  "arcium": {
+    "x86_64_linux": {},
+    "aarch64_linux": {},
+    "x86_64_macos": {},
+    "aarch64_macos": {}
+  }
+}
